@@ -31,7 +31,7 @@ We think about infrastructure as layers, each one resting on the one below. Ever
 
 Blockchain nodes are demanding infrastructure: they never stop syncing, and their performance is measured in public. We run them with the same hardware, automation and monitoring as everything else.
 
-<a href="https://info.lavanet.xyz/provider/lava@15ngms6me8r486xs3nda0y6p2d56gym687etymg"><img src="https://raw.githubusercontent.com/lumarispro/lumarispro/main/media/lava.svg?v=1" width="100%" alt="Lumaris on Lava Network: RPC provider for 31 specs"></a>
+<a href="https://info.lavanet.xyz/provider/lava@15ngms6me8r486xs3nda0y6p2d56gym687etymg"><img src="https://raw.githubusercontent.com/lumarispro/lumarispro/main/media/lava.svg?v=2" width="100%" alt="Lumaris on Lava Network: RPC provider for 35 specs"></a>
 
 ## How we work
 
